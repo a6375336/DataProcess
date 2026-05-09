@@ -1,0 +1,18 @@
+# Exclude build, devel, logs, and .catkin_tools directories
+build/
+devel/
+logs/
+.catkin_tools/
+
+# Exclude Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+#Exclude .egg-info
+*.egg-info/
+
+*.bag
+*.pkl
+*.txt
